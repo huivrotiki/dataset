@@ -1,0 +1,5 @@
+{
+  "name": "LoRA Dataset Builder",
+  "description": "Professional automated pipeline for preparing image datasets for character consistency LoRA training.",
+  "requestFramePermissions": []
+}
